@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+uploads/
+phone_photo.jpg
+voice.mp3
